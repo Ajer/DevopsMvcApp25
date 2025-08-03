@@ -1,0 +1,7 @@
+C:\Users\ronne.LAPTOP-00V01P49\source\repos\DevopsVSCode\DevopsMvcApp25\devopsmvc25\Publish\devopsmvc25.exe
+C:\Users\ronne.LAPTOP-00V01P49\source\repos\DevopsVSCode\DevopsMvcApp25\devopsmvc25\Publish\appsettings.Development.json
+C:\Users\ronne.LAPTOP-00V01P49\source\repos\DevopsVSCode\DevopsMvcApp25\devopsmvc25\Publish\appsettings.json
+C:\Users\ronne.LAPTOP-00V01P49\source\repos\DevopsVSCode\DevopsMvcApp25\devopsmvc25\Publish\devopsmvc25.dll
+C:\Users\ronne.LAPTOP-00V01P49\source\repos\DevopsVSCode\DevopsMvcApp25\devopsmvc25\Publish\devopsmvc25.deps.json
+C:\Users\ronne.LAPTOP-00V01P49\source\repos\DevopsVSCode\DevopsMvcApp25\devopsmvc25\Publish\devopsmvc25.runtimeconfig.json
+C:\Users\ronne.LAPTOP-00V01P49\source\repos\DevopsVSCode\DevopsMvcApp25\devopsmvc25\Publish\devopsmvc25.pdb

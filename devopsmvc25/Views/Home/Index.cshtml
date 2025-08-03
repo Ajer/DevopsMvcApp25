@@ -1,0 +1,28 @@
+﻿@model Calculator
+
+@{
+    ViewData["Title"] = "Home Page";
+}
+
+<div class="text-center">
+    <h2 class="display-4">Welcome to Calculator</h2>
+</div>
+<form asp-controller="Home" asp-action="Index" method="post">
+    <div class="form-group">
+        <div class="row">
+            <label asp-for="NumberA" class="col-lg-2"></label>
+            <input type="number" asp-for="NumberA" class="col-lg-2" />
+        </div>
+        <div class="row">
+            <label asp-for="NumberB" class="col-lg-2"></label>
+            <input type="number" asp-for="NumberB" class="col-lg-2" />
+        </div>
+        <div class="row">
+            <label asp-for="Total" class="col-lg-2"></label>
+            <input type="number" asp-for="Total" class="col-lg-2" disabled="disabled" />
+        </div>
+        <div class="row">
+            <input class="myAdjust col-lg-2" type="submit" style="margin-top:10px;width:220px" value="Calculate" />
+        </div>
+    </div>
+</form>
